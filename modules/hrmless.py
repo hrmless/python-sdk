@@ -740,7 +740,7 @@ class HRMLess:
         Delete a candidate
 
         Docs:
-            https://docs.hrmless.com/api/candidates?lang=python#delete-all-candidates
+            https://docs.hrmless.com/api/candidates?lang=python#delete-candidate-by-id
         
         Args:
             org_id: Organization ID
