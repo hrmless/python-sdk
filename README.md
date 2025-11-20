@@ -64,7 +64,7 @@ This will demonstrate:
 2. **Organization Settings** - Get and update organization configuration
 3. **Position Management** - Create, read, update, delete positions
 4. **Candidate Management** - Add and manage candidates
-5. **Interview Management** - Schedule and track interviews
+5. **Interview Management** - track interview results
 
 **The client automatically handles:**
 - Authentication on initialization
